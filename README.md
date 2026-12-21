@@ -2,6 +2,18 @@
 
 **A bilingual Flutter web application for preparing academic course specifications.** Organize course information, learning outcomes, teaching strategies, assessment details, and resources, then generate course documents in Arabic or English.
 
+## CMS interface showcase
+
+[View the portfolio case study](https://omarsaidkamel.github.io/projects/course/) · [Arabic case study](https://omarsaidkamel.github.io/ar/projects/course/) · [Detailed showcase](docs/CMS-SHOWCASE.md)
+
+The screenshots below document the **newer local CMS iteration**, using the application’s Flutter widgets with synthetic demo accounts, courses and aggregate student results. The client is presented anonymously. The existing tracked application source remains the earlier course-specification implementation; these images do not imply a source-code upgrade or a public live backend.
+
+![Assigned course workspace with synthetic data](docs/screenshots/course-courses.jpg)
+
+![Arabic course specification with synthetic data](docs/screenshots/course-specification-ar.jpg)
+
+![Course-report statistics using synthetic results](docs/screenshots/course-statistics.jpg)
+
 [Setup](#setup) · [Example workflow](#example-workflow) · [Source map](#source-map)
 
 ## Main capabilities
@@ -89,6 +101,6 @@ flutter analyze
 
 Setup instructions were checked against repository files. Backend connectivity, a fresh build, and generated-document rendering were not tested as part of this documentation update.
 
-## Screenshots
+## Screenshot scope
 
-No application screenshots were identified in the repository. The bundled institute logo is a document asset, not a screenshot. Capture the bilingual form and a sanitized sample PDF when a development backend is available.
+See the [CMS interface showcase](#cms-interface-showcase) and [capture notes](docs/CMS-SHOWCASE.md). All visible names, addresses and numerical results are synthetic. Client branding and production service addresses are excluded from the published showcase.
